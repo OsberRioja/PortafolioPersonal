@@ -19,6 +19,7 @@
       <a href="#proyectos">Proyectos</a>
       <a href="#stack">Stack</a>
       <a href="#contacto">Contacto</a>
+      <button id="idioma" type="button" aria-label="Change language / Cambiar idioma">EN</button>
       <button id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
     </nav>
   </header>
@@ -27,7 +28,7 @@
     <section id="inicio" class="hero wrap">
       <div>
         <h1>Ingeniero de Software. Desarrollador Full Stack.</h1>
-        <p class="lead">Soy Osber Rioja Lopez, Full Stack Developer enfocado en el diseño y desarrollo de apliaciones y sistemas. Me interesa construir soluciones que integren arquitectura sólida, tecnologías adecuadas y una experiencia de usuario funcional.</p>
+        <p class="lead">Soy Osber Rioja Lopez, Full Stack Developer enfocado en el diseño y desarrollo de aplicaciones y sistemas. Me interesa construir soluciones que integren arquitectura sólida, tecnologías adecuadas y una experiencia de usuario funcional.</p>
         <p class="acciones">
           <a class="btn" href="#contacto">Escríbeme</a>
           <a class="btn sec" href="assets/cv/Resume_OsberRiojaLopez.pdf" download>Descargar CV</a>
@@ -53,8 +54,8 @@ correo al cliente:  enviado</code></pre>
       <div class="sobre">
         <img src="assets/img/me.png" alt="Foto de Osber Rioja Lopez" width="160" height="160">
         <p>
-            Soy ingeniero de Software, con interés en el diseño, desarrollo y evolución de soluciones tecnológicas.<br><br> 
-            Mi experiencia abarca el desarrollo de aplicaciones web, la construción de sistemas backend
+            Soy ingeniero de software, con interés en el diseño, desarrollo y evolución de soluciones tecnológicas.<br><br>
+            Mi experiencia abarca el desarrollo de aplicaciones web, la construcción de sistemas backend
             y la integración de servicios y tecnologías. Me interesa especialmente la arquitectura de software, la calidad
             del código y el desarrollo de soluciones que respondan de manera efectiva a necesidades reales.<br><br>
             Me gusta analizar problemas, explorar alternativas y trabajar en la construcción de software
@@ -81,7 +82,7 @@ correo al cliente:  enviado</code></pre>
           <p class="fecha">Dic 2025 – Jul 2026 · Cochabamba</p>
           <p>
             Diseñé y desarrollé un sistema de punto de venta (POS) para una cadena comercial, orientado a
-            centralizary optimizar la gestión de sus operaciones. La solución integra módulos de ventas,
+            centralizar y optimizar la gestión de sus operaciones. La solución integra módulos de ventas,
             inventario, reportes y control de caja, junto con una API REST y una base de datos relacional. <br>
             Participé en el levantamiento de requerimientos directamente con los usuarios, el diseño de la
             solución y el desarrollo de sus componentes frontend y backend.
@@ -94,8 +95,8 @@ correo al cliente:  enviado</code></pre>
             Participé en el desarrollo y mantenimiento de servicios backend, trabajando en la integración de
             Stripe para la gestión de pagos y suscripciones.<br>Implementé y ajusté flujos basados en webhooks
             para mantener sincronizado el estado de las suscripciones con los eventos de pago, incluyendo la
-            correción de inconsistencias que permitían mantener el acceso después de un pago rechazado. También
-            trabajé en la automatización de notificaciones por correo electronico.
+            corrección de inconsistencias que permitían mantener el acceso después de un pago rechazado. También
+            trabajé en la automatización de notificaciones por correo electrónico.
           </p>
         </li>
       </ol>
@@ -104,12 +105,23 @@ correo al cliente:  enviado</code></pre>
     <section id="proyectos" class="wrap dos-col">
       <h2>Proyectos</h2>
       <ul class="proyectos">
+        <li class="sin-img">
+          <div>
+            <h3>Sistema POS para cadena de tiendas</h3>
+            <p>
+                Sistema de punto de venta desarrollado como proyecto de grado para una cadena comercial. Reúne ventas,
+                inventario, reportes y control de caja en una sola aplicación, con API REST y base de datos relacional,
+                y con flujos de interfaz pensados para que los empleados trabajen con mayor eficiencia.
+            </p>
+            <p class="nota">Es un sistema privado y no está desplegado públicamente. Capturas y demostración disponibles a pedido.</p>
+          </div>
+        </li>
         <li>
           <img src="assets/img/portafolio3.jpg" alt="Captura de TDD Lab" loading="lazy">
           <div>
             <h3>TDD Lab</h3>
             <p>
-                Plataforma web orientada al aprendizaje orientada a la metodología TDD
+                Plataforma web orientada al aprendizaje de la metodología TDD
                 (Test Driven Development). Su propósito es facilitar la comprensión y práctica de este enfoque
                 de desarrollo mediante un entorno interactivo que permite a los usuarios familiarizarse
                 con el proceso de escribir pruebas y desarrollar software a partir de ellas.
@@ -134,8 +146,8 @@ correo al cliente:  enviado</code></pre>
           <div>
             <h3>Aviadores</h3>
             <p>
-                Sitio web informativo dedicado al Club Jorge Wilstermann de Cochabamba. Presenta contenido 
-                relacionado con la institución deportiva y ofrece un espacio digital para consultar información 
+                Sitio web informativo dedicado al Club Jorge Wilstermann de Cochabamba. Presenta contenido
+                relacionado con la institución deportiva y ofrece un espacio digital para consultar información
                 relevante sobre el club y su actividad.
             </p>
             <a href="https://delicate-rolypoly-21b29a.netlify.app/" target="_blank" rel="noopener">Visitar el proyecto</a>
@@ -158,7 +170,8 @@ correo al cliente:  enviado</code></pre>
     <section id="contacto" class="wrap dos-col">
       <h2>Contacto</h2>
       <div>
-        <p>¿Te interesa conocer más sobre mi trabajo o tienes alguna oportunidad de colaboración? Puedes ponerte en contacto conmigo.</p>
+        <p>¿Te interesa conocer más sobre mi trabajo o tienes alguna oportunidad de colaboración? Puedes ponerte en contacto conmigo por correo o envíame un mensaje al whatsapp.</p>
+        <p class="acciones"><a id="whatsapp" class="btn" href="https://wa.me/59160733137" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
         <form name="contacto" method="POST" data-netlify="true">
           <input type="hidden" name="form-name" value="contacto">
           <label>Nombre <input type="text" name="nombre" required></label>
@@ -175,6 +188,7 @@ correo al cliente:  enviado</code></pre>
   </main>
 
   <footer class="wrap"><p>© <span id="anio">2026</span> Osber Rioja Lopez</p></footer>
+  <script src="js/i18n-en.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
