@@ -1,351 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Mi Portafolio</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-    <style>
-        /* Agrega estilos personalizados si es necesario */
-        body {
-            padding-top: 56px;
-        }
-
-        /* Centra verticalmente el contenido de la columna izquierda */
-        .center-vertical {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            height: 100%;
-        }
-
-        /* Centra la imagen en la columna derecha */
-        .center-image {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osber Rioja Lopez | Full Stack Developer</title>
+  <meta name="description" content="Full Stack Developer en Cochabamba, Bolivia. Backend con Node.js y PostgreSQL, integración de pagos y herramientas de IA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
 <body>
-
-    <!-- Barra de navegación -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <a class="navbar-brand" href="#">Mi Portafolio</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
-                <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre Mí</a></li>
-                <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
-                <li class="nav-item"><a class="nav-link" href="#portfolio">Portafolio</a></li>
-                <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
-                <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-                <button id="cambiarTemaBtn" class="btn btn-light">Cambiar Tema</button>
-                <!-- Puedes agregar más secciones a la barra de navegación según sea necesario -->
-            </ul>
-        </div>
+  <header class="topbar">
+    <a class="marca" href="#inicio">Osber Rioja</a>
+    <nav aria-label="Principal">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto">Contacto</a>
+      <button id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
     </nav>
+  </header>
 
-
-    <!-- Sección de Inicio -->
-    <section id="inicio" class="container mt-5">
-        <h1>Bienvenido a Mi Portafolio</h1>
-        <!-- Puedes agregar más contenido según sea necesario -->
+  <main>
+    <section id="inicio" class="hero wrap">
+      <div>
+        <h1>Ingeniero de Software. Desarrollador Full Stack.</h1>
+        <p class="lead">Soy Osber Rioja Lopez, Full Stack Developer enfocado en el diseño y desarrollo de apliaciones y sistemas. Me interesa construir soluciones que integren arquitectura sólida, tecnologías adecuadas y una experiencia de usuario funcional.</p>
+        <p class="acciones">
+          <a class="btn" href="#contacto">Escríbeme</a>
+          <a class="btn sec" href="assets/cv/Resume_OsberRiojaLopez.pdf" download>Descargar CV</a>
+        </p>
+      </div>
+      <figure class="evento" aria-label="Ejemplo de un problema que resolví en producción">
+        <figcaption>Integración y gestión de suscripciones con Stripe</figcaption>
+<pre><code>evento: payment_failed
+suscripción antes:  activa   ✗
+suscripción ahora:  inactiva ✓
+correo al cliente:  enviado</code></pre>
+        <p>
+            Participé en el desarrollo de la integración de pagos mediante Stripe, trabajando
+            con webhooks para sincronizar los eventos de pago con el estado de las suscripciones<br>
+            <strong>Áreas de trabajo:</strong> Integración de APIs, webhooks, gestión de suscripciones y lógica
+            de negocio.
+        </p>
+      </figure>
     </section>
 
-    <!-- Sección Sobre Mí -->
-    <section id="sobre-mi" class="container mt-5">
-        <h2>Sobre Mí</h2>
-        <div class="row">
-            <!-- Columna Izquierda -->
-            <div class="col-md-6 center-vertical">
-                <h2>Osber Rioja Lopez</h2>
-                <p>Estudiante de Ingenieria de Sistemas en la universidad Catolica Boliviana "San Pablo" Regional Cochabamba. 
-                    Aficionado a hacer paginas Web con html, css y JavaScript. Me gusta la música y los deportes, en especial el futbol.
-                </p>
-            </div>
-            <!-- Columna Derecha -->
-            <div class="col-md-6 center-image">
-                <img src="me.png" alt="Foto de Osber Rioja Lopez" class="img-fluid rounded-circle" style="max-width: 300px;">
-            </div>
-        </div>
-        <!-- Puedes agregar más contenido según sea necesario -->
+    <section id="sobre-mi" class="wrap dos-col">
+      <h2>Sobre mí</h2>
+      <div class="sobre">
+        <img src="assets/img/me.png" alt="Foto de Osber Rioja Lopez" width="160" height="160">
+        <p>
+            Soy ingeniero de Software, con interés en el diseño, desarrollo y evolución de soluciones tecnológicas.<br><br> 
+            Mi experiencia abarca el desarrollo de aplicaciones web, la construción de sistemas backend
+            y la integración de servicios y tecnologías. Me interesa especialmente la arquitectura de software, la calidad
+            del código y el desarrollo de soluciones que respondan de manera efectiva a necesidades reales.<br><br>
+            Me gusta analizar problemas, explorar alternativas y trabajar en la construcción de software
+            funcional, mantenible y escalable.
+        </p>
+      </div>
     </section>
 
-    <!-- Sección Habilidades -->
-    <section id="habilidades" class="container mt-5 text-center">
-        <h2>Habilidades</h2>
-        <div class="row">
-            <!-- Primera Fila -->
-            <div class="col-md-6 center-image">
-                <img src="habilidad1.png" alt="CSS" class="img-fluid" style="max-width: 150px;">
-            </div>
-            <div class="col-md-6 center-vertical">
-                <h3>HTML</h3>
-                <p>El Lenguaje de Marcado de Hipertexto (HTML) es el código que se utiliza para estructurar y desplegar una página web y sus contenidos. Por ejemplo, sus contenidos podrían ser párrafos, una lista con viñetas, o imágenes y tablas de datos.</p>
-            </div>
-        </div>
-        <div class="row mt-3">
-            <!-- Segunda Fila -->
-            <div class="col-md-6 center-image">
-                <img src="habilidad2.png" alt="HTML" class="img-fluid" style="max-width: 150px;">
-            </div>
-            <div class="col-md-6 center-vertical">
-                <h3>CSS</h3>
-                <p>CSS son las siglas de “Cascading Style Sheets” (hojas de estilo en cascada). CSS es un lenguaje para la composición y estructuración de páginas web (HTML o XML). Este lenguaje contiene elementos de codificación y se compone de estas “Cascading Style Sheets” que también se llaman archivos CSS (. css).</p>
-            </div>
-        </div>
-        <div class="row mt-3">
-            <!-- Tercera Fila -->
-            <div class="col-md-6 center-image">
-                <img src="habilidad3.png" alt="JavaScript" class="img-fluid" style="max-width: 150px;">
-            </div>
-            <div class="col-md-6 center-vertical">
-                <h3>JavaScript</h3>
-                <p>JavaScript es un lenguaje de programación que los desarrolladores utilizan para hacer páginas web interactivas. Desde actualizar fuentes de redes sociales a mostrar animaciones y mapas interactivos, las funciones de JavaScript pueden mejorar la experiencia del usuario de un sitio web.</p>
-            </div>
-        </div>
+    <section id="experiencia" class="wrap dos-col">
+      <h2>Experiencia</h2>
+      <ol class="linea">
+        <li>
+          <h3>Software Developer, R&amp;D Labs AI</h3>
+          <p class="fecha">Septiembre 2026 – actualidad · Remoto</p>
+          <p>
+            Participo en la integración y adaptación de herramientas de desarrollo asistido por Inteligencia artificial
+            dentro de los productos de la empresa. Mi trabajo incluye evaluación de soluciones tecnológicas,
+            configuración de entornos de desarrollo y documentación técnica para facilitar su implementación y
+            mantenimiento.
+          </p>
+        </li>
+        <li>
+          <h3>Full Stack Developer, Cyrex Store</h3>
+          <p class="fecha">Dic 2025 – Jul 2026 · Cochabamba</p>
+          <p>
+            Diseñé y desarrollé un sistema de punto de venta (POS) para una cadena comercial, orientado a
+            centralizary optimizar la gestión de sus operaciones. La solución integra módulos de ventas,
+            inventario, reportes y control de caja, junto con una API REST y una base de datos relacional. <br>
+            Participé en el levantamiento de requerimientos directamente con los usuarios, el diseño de la
+            solución y el desarrollo de sus componentes frontend y backend.
+          </p>
+        </li>
+        <li>
+          <h3>Backend Developer Intern, R&amp;D Labs AI</h3>
+          <p class="fecha">Jun – Dic 2025 · Remoto</p>
+          <p>
+            Participé en el desarrollo y mantenimiento de servicios backend, trabajando en la integración de
+            Stripe para la gestión de pagos y suscripciones.<br>Implementé y ajusté flujos basados en webhooks
+            para mantener sincronizado el estado de las suscripciones con los eventos de pago, incluyendo la
+            correción de inconsistencias que permitían mantener el acceso después de un pago rechazado. También
+            trabajé en la automatización de notificaciones por correo electronico.
+          </p>
+        </li>
+      </ol>
     </section>
 
-    <!-- Sección Portafolio -->
-    <section id="portfolio" class="container mt-5 text-center">
-        <h2>Portafolio</h2>
-        <div class="row">
-            <!-- Primer Elemento -->
-            <div class="col-md-4">
-                <img src="portafolio1.jpg" alt="Proyecto 1" class="img-fluid">
-                <h3>Aviadores</h3>
-                <p>Pagina hecha en la materia de TecWeb</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalProyecto1">Ver</button>
-            </div>
-            <!-- Segundo Elemento -->
-            <div class="col-md-4">
-                <img src="portafolio2.jpg" alt="Proyecto 2" class="img-fluid">
-                <h3>Juego de Memoria</h3>
-                <p>Juego web hecho para la materia de matematicas Discretas.</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalProyecto2">Ver</button>
-            </div>
-            <!-- Tercer Elemento -->
-            <div class="col-md-4">
-                <img src="portafolio3.jpg" alt="Proyecto 3" class="img-fluid">
-                <h3>TDDLab</h3>
-                <p>Proyecto para taller de desarrollo de software</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalProyecto3">Ver</button>
-            </div>
-        </div>
+    <section id="proyectos" class="wrap dos-col">
+      <h2>Proyectos</h2>
+      <ul class="proyectos">
+        <li>
+          <img src="assets/img/portafolio3.jpg" alt="Captura de TDD Lab" loading="lazy">
+          <div>
+            <h3>TDD Lab</h3>
+            <p>
+                Plataforma web orientada al aprendizaje orientada a la metodología TDD
+                (Test Driven Development). Su propósito es facilitar la comprensión y práctica de este enfoque
+                de desarrollo mediante un entorno interactivo que permite a los usuarios familiarizarse
+                con el proceso de escribir pruebas y desarrollar software a partir de ellas.
+            </p>
+            <a href="https://tddlab-hosting-firebase.web.app/" target="_blank" rel="noopener">Visitar el proyecto</a>
+          </div>
+        </li>
+        <li>
+          <img src="assets/img/portafolio2.jpg" alt="Captura del juego de memoria" loading="lazy">
+          <div>
+            <h3>Juego de lógica</h3>
+            <p>
+                Aplicación web interactiva basada en desafíos de lógica proposicional. Los jugadores deben
+                identificar y relacionar expresiones lógicas equivalentes para completar el tablero, combinando
+                mecánicas de memoria con desafíos de razonamiento lógico.
+            </p>
+            <a href="https://soft-semolina-a13025.netlify.app/" target="_blank" rel="noopener">Jugar ahora</a>
+          </div>
+        </li>
+        <li>
+          <img src="assets/img/portafolio1.jpg" alt="Captura de la página Aviadores" loading="lazy">
+          <div>
+            <h3>Aviadores</h3>
+            <p>
+                Sitio web informativo dedicado al Club Jorge Wilstermann de Cochabamba. Presenta contenido 
+                relacionado con la institución deportiva y ofrece un espacio digital para consultar información 
+                relevante sobre el club y su actividad.
+            </p>
+            <a href="https://delicate-rolypoly-21b29a.netlify.app/" target="_blank" rel="noopener">Visitar el proyecto</a>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <!-- Modales para cada proyecto -->
-    <div class="modal fade" id="modalProyecto1" tabindex="-1" role="dialog" aria-labelledby="modalProyecto1Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalProyecto1Label">Pagina Aviadores</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Proyecto 1 -->
-                    <p>Pagina Web con informacion del Equipo Wilstermann de Cochabamba</p>
-                    <a href="https://delicate-rolypoly-21b29a.netlify.app/" target="_blank">Visita la pagina</a>
-
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal fade" id="modalProyecto2" tabindex="-1" role="dialog" aria-labelledby="modalProyecto2Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalProyecto2Label">Juego Web</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Proyecto 2 -->
-                    <p>Este juego consiste en destapar todas las casillas para ganar el juego, las casillas contienen equivalencias logicas.</p>
-                    <a href="https://soft-semolina-a13025.netlify.app/" target="_blank">Juega Aqui</a>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal fade" id="modalProyecto3" tabindex="-1" role="dialog" aria-labelledby="modalProyecto3Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalProyecto3Label">TDDLab</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Proyecto 3 -->
-                    <p>Actualmente me encuentro trabajando en este proyecto, para ayudar a estudiantes y docente de la materia de Ingenieria de Software, es una herramienta para ayudar en el proceso de aprendizaje de TDD</p>
-                    <a href="https://tddlab-hosting-firebase.web.app/" target="_blank">visita la app</a>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Sección Servicios -->
-    <section id="servicios" class="container mt-5 text-center">
-        <h2>Servicios</h2>
-        <div class="row">
-            <!-- Primer Servicio -->
-            <div class="col-md-4">
-                <img src="servicio1.jpg" alt="Servicio 1" class="img-fluid" width="250px" height="150px">
-                <h3>Desarrollo de Páginas Web</h3>
-                <p>Servicio de desarrollo de paginas web</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalServicio1">Ver</button>
-            </div>
-            <!-- Segundo Servicio -->
-            <div class="col-md-4">
-                <img src="servicio2.jpg" alt="Servicio 2" class="img-fluid" width="250px" height="150px">
-                <h3>Desarrollo de aplicaciones</h3>
-                <p>servicio de desarrollo de aplicaciones</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalServicio2">Ver</button>
-            </div>
-            <!-- Tercer Servicio -->
-            <div class="col-md-4">
-                <img src="servicio3.jpg" alt="Servicio 3" class="img-fluid" width="250px" height="150px">
-                <h3>Mantenimiento</h3>
-                <p>Servicio de mantemiento de sistemas</p>
-                <button class="btn btn-primary" data-toggle="modal" data-target="#modalServicio3">Ver</button>
-            </div>
-        </div>
+    <section id="stack" class="wrap dos-col">
+      <h2>Tecnologías y herramientas</h2>
+      <dl class="stack">
+        <dt>Lenguajes</dt><dd>JavaScript, TypeScript, SQL, Python, C#, C++</dd>
+        <dt>Frontend</dt><dd>React, HTML5, CSS3, TailwindCSS</dd>
+        <dt>Backend</dt><dd>Node.js, Express, APIs REST, JWT</dd>
+        <dt>Bases de datos y ORM</dt><dd>PostgreSQL, MongoDB, MySQL, Prisma</dd>
+        <dt>Herramientas y metodologías</dt><dd>Git, GitHub, Docker, Postman, Scrum</dd>
+      </dl>
     </section>
 
-    <!-- Modales para cada servicio -->
-    <div class="modal fade" id="modalServicio1" tabindex="-1" role="dialog" aria-labelledby="modalServicio1Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalServicio1Label">Servicio 1</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Servicio 1 -->
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac risus ligula.</p>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal fade" id="modalServicio2" tabindex="-1" role="dialog" aria-labelledby="modalServicio2Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalServicio2Label">Servicio 2</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Servicio 2 -->
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac risus ligula.</p>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal fade" id="modalServicio3" tabindex="-1" role="dialog" aria-labelledby="modalServicio3Label" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalServicio3Label">Servicio 3</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <!-- Contenido del modal para el Servicio 3 -->
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac risus ligula.</p>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Sección Contacto -->
-    <section id="contacto" class="container mt-5">
-        <h2>Contacto</h2>
-        <form>
-            <div class="form-row">
-                <div class="form-group col-md-6">
-                    <label for="nombre">Nombre</label>
-                    <input type="text" class="form-control" id="nombre" placeholder="Nombre">
-                </div>
-                <div class="form-group col-md-6">
-                    <label for="email">Correo Electrónico</label>
-                    <input type="email" class="form-control" id="email" placeholder="Correo Electrónico">
-                </div>
-            </div>
-            <div class="form-group">
-                <label for="asunto">Asunto</label>
-                <input type="text" class="form-control" id="asunto" placeholder="Asunto">
-            </div>
-            <div class="form-group">
-                <label for="mensaje">Mensaje</label>
-                <textarea class="form-control" id="mensaje" rows="4" placeholder="Mensaje"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+    <section id="contacto" class="wrap dos-col">
+      <h2>Contacto</h2>
+      <div>
+        <p>¿Te interesa conocer más sobre mi trabajo o tienes alguna oportunidad de colaboración? Puedes ponerte en contacto conmigo.</p>
+        <form name="contacto" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contacto">
+          <label>Nombre <input type="text" name="nombre" required></label>
+          <label>Correo <input type="email" name="correo" required></label>
+          <label>Mensaje <textarea name="mensaje" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Enviar mensaje</button>
         </form>
+        <p class="enlaces">
+          <a href="mailto:osberriojalopez@gmail.com">osberriojalopez@gmail.com</a>
+          <a href="https://github.com/OsberRioja" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
     </section>
+  </main>
 
-    <!-- Pie de página -->
-    <footer class="container-fluid text-center bg-dark text-light p-3 mt-5">
-        <p>&copy; 2024 Mi Portafolio</p>
-    </footer>
-
-    <!-- Scripts de Bootstrap y jQuery -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script>
-        // Función para cambiar el tema y el fondo
-        function cambiarTema() {
-            // Cambiar el fondo a gris
-            document.body.style.backgroundColor = '#1a1b1c';
-    
-            // Puedes agregar más estilos de tema oscuro según tus preferencias
-            // Aquí estoy cambiando el color del texto a blanco como ejemplo
-            document.body.style.color = 'white';
-    
-            // Cambia el color de fondo del botón a oscuro
-            document.getElementById('cambiarTemaBtn').classList.remove('btn-light');
-            document.getElementById('cambiarTemaBtn').classList.add('btn-dark');
-        }
-    
-        // Asigna la función al evento click del botón
-        document.getElementById('cambiarTemaBtn').addEventListener('click', cambiarTema);
-    </script>
-
+  <footer class="wrap"><p>© <span id="anio">2026</span> Osber Rioja Lopez</p></footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
